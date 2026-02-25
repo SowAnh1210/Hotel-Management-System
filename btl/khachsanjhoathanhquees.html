@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hotel Management System</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="sidebar">
+    <div class="logo">🏨 HotelPro</div>
+    <ul>
+        <li>Dashboard</li>
+        <li>Quản lý phòng</li>
+        <li>Đặt phòng</li>
+        <li>Check-in / Check-out</li>
+        <li>Hóa đơn</li>
+        <li>Khách hàng</li>
+        <li>Tài khoản</li>
+    </ul>
+</div>
+
+<div class="content">
+
+    <div class="topbar">
+        <h1>Hotel Management Dashboard</h1>
+        <div>👤 Admin</div>
+    </div>
+
+    <!-- DASHBOARD -->
+    <div class="cards">
+        <div class="card gradient1">
+            <h3>Phòng trống</h3>
+            <h2>15</h2>
+        </div>
+        <div class="card gradient2">
+            <h3>Đang ở</h3>
+            <h2>8</h2>
+        </div>
+        <div class="card gradient3">
+            <h3>Booking hôm nay</h3>
+            <h2>5</h2>
+        </div>
+        <div class="card gradient4">
+            <h3>Doanh thu</h3>
+            <h2>25.000.000đ</h2>
+        </div>
+    </div>
+
+    <!-- QUẢN LÝ PHÒNG -->
+    <div class="section">
+        <h2>Quản lý phòng</h2>
+        <input type="text" placeholder="Mã phòng">
+        <select>
+            <option>Standard</option>
+            <option>Deluxe</option>
+            <option>VIP</option>
+        </select>
+        <button>Thêm phòng</button>
+
+        <table>
+            <tr>
+                <th>Mã phòng</th>
+                <th>Loại</th>
+                <th>Trạng thái</th>
+                <th>Hành động</th>
+            </tr>
+            <tr>
+                <td>P101</td>
+                <td>VIP</td>
+                <td><span class="badge occupied">Đang ở</span></td>
+                <td><button>Sửa</button> <button>Xóa</button></td>
+            </tr>
+            <tr>
+                <td>P102</td>
+                <td>Standard</td>
+                <td><span class="badge available">Trống</span></td>
+                <td><button>Sửa</button> <button>Xóa</button></td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- ĐẶT PHÒNG -->
+    <div class="section">
+        <h2>Đặt phòng</h2>
+        <input type="date">
+        <input type="date">
+        <select>
+            <option>Standard</option>
+            <option>Deluxe</option>
+            <option>VIP</option>
+        </select>
+        <input type="text" placeholder="Tên khách">
+        <button>Tạo Booking</button>
+    </div>
+
+    <!-- CHECK-IN / OUT -->
+    <div class="section">
+        <h2>Check-in / Check-out</h2>
+        <button>Check-in</button>
+        <button>Check-out</button>
+    </div>
+
+    <!-- HÓA ĐƠN -->
+    <div class="section">
+        <h2>Hóa đơn</h2>
+        <input type="number" placeholder="Số đêm">
+        <input type="number" placeholder="Phí dịch vụ">
+        <input type="number" placeholder="Giảm giá">
+        <button>Tính tiền</button>
+    </div>
+
+    <!-- KHÁCH HÀNG -->
+    <div class="section">
+        <h2>Khách hàng</h2>
+        <input type="text" placeholder="Tên khách">
+        <button>Thêm</button>
+    </div>
+
+</div>
+
+</body>
+</html>
